@@ -1,0 +1,20 @@
+{
+  "name": "geo-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lua atomic transfer + Redis GEO reference implementation (TypeScript).",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "express": "4.19.2",
+    "ioredis": "5.4.1"
+  },
+  "devDependencies": {
+    "@types/express": "4.17.21",
+    "@types/node": "20.14.2",
+    "typescript": "5.4.5"
+  }
+}
